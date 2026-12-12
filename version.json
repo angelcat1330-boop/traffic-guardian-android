@@ -1,0 +1,9 @@
+{
+  "version_name": "1.1",
+  "version_code": 2,
+  "date": "2026-12-12",
+  "apk": "traffic-guardian.apk",
+  "size": 22693223,
+  "sha256": "7802331bb0bde68fa7e8654273d7ae0be1e2573c7688b6d86642d0afddb2c3c7",
+  "notes": "- 設定裡新增「版本資訊」，可以手動檢查更新\n- 每天第一次開啟 App 時會自動檢查新版本，有新版會詢問要不要更新（更新後資料都會保留）"
+}
